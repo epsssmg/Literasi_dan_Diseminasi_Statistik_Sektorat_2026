@@ -144,12 +144,12 @@
                 
                 <!-- Header 3 Logo Instansi (Pemkot Semarang, Diskominfo & SAMAWA) -->
                 <header class="relative z-10 inline-flex items-center justify-center gap-3 sm:gap-5 bg-white/95 backdrop-blur-xs px-4 sm:px-6 py-2.5 sm:py-3 rounded-2xl shadow-sm border border-sky-200/80 mb-7 lg:mb-14">
-                    <!-- Logo 1: Pemerintah Kota Semarang -->
+                    <!-- Logo 1: Pemerintah Kota Semarang (Mencoba file lokal logo_pemkot.png lalu fallback ke URL gambar langsung) -->
                     <img 
-                        src="https://share.google/LTJu1u2HzKdXnoHqB" 
+                        src="logo_pemkot.png" 
                         alt="Logo Pemerintah Kota Semarang" 
                         class="h-10 sm:h-11 lg:h-11 w-auto object-contain shrink-0"
-                        onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%2244%22 viewBox=%220 0 112 44%22><rect width=%22112%22 height=%2244%22 rx=%226%22 fill=%22%23E2E8F0%22/><text x=%2250%%22 y=%2252%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%229%22 font-weight=%22bold%22 fill=%22%23192A76%22>logo_pemkot.png</text></svg>';"
+                        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Lambang_Kota_Semarang.png/240px-Lambang_Kota_Semarang.png';}else{this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22112%22 height=%2244%22 viewBox=%220 0 112 44%22><rect width=%22112%22 height=%2244%22 rx=%226%22 fill=%22%23E2E8F0%22/><text x=%2250%%22 y=%2252%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%229%22 font-weight=%22bold%22 fill=%22%23192A76%22>logo_pemkot.png</text></svg>';}"
                     >
 
                     <!-- Garis Pemisah Vertikal -->
